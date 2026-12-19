@@ -1,0 +1,12 @@
+{
+  "name": "wally-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wally: username-first naira and crypto finance app (front-end prototype, simulated data)",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "start": "npx --yes serve . -l 3000",
+    "check": "node --check assets/app.js"
+  },
+  "license": "UNLICENSED"
+}
